@@ -7,7 +7,7 @@ GitHub fit the same connector interface later.
 Part of Samba Conductor v2. Design: [docs/design.md](docs/design.md) and the family's
 [architecture.md](https://github.com/openbasalt/samba-conductor-docs/blob/main/architecture.md).
 
-Container image: `docker.io/openbasalt/samba-conductor-sync`, tags `0.1.1` and `latest` (the containers release; conductor-sync 0.1.0 inside), also on `ghcr.io/openbasalt` with the same digests, see [containers.md](https://github.com/openbasalt/samba-conductor-docs/blob/main/containers.md).
+Container image: `docker.io/openbasalt/samba-conductor-sync`, tags `0.3.1` and `latest` (the containers release; conductor-sync 0.3.1 inside), also on `ghcr.io/openbasalt` with the same digests, see [containers.md](https://github.com/openbasalt/samba-conductor-docs/blob/main/containers.md).
 
 ## What it does
 
@@ -116,9 +116,10 @@ scripts under the prefix `conductor-synclab`, network `10.95.0.0/24`, domain
 
 ## Status
 
-0.3.0 released on 2026-11-24 (signed tag `v0.3.0`, packages `0.3.0-1` in
-the APT `stable` suite and in basalt-tools), built with Go 1.27.4; the
-container image above carries an earlier version. 0.3.0 authorizes the
+0.3.1 released (signed tag `v0.3.1`, packages `0.3.1-1` in the APT
+`stable` suite and in basalt-tools), a security update of 0.3.0 built with
+Go 1.27.5 (standard library fixes); the container image above carries
+it. No configuration change from 0.3.0. 0.3.0 authorizes the
 Google service account with a custom administrator role by default
 (`google.auth_mode = "service-account"`) instead of domain-wide delegation,
 and adoption by address waits for an administrator's approval
